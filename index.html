@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mateusz Szczęśniak - CV</title>
+    <style>
+        :root {
+            --primary-color: #333;
+            --text-color: #444;
+            --bg-color: #fcfcfc;
+            --container-bg: #fff;
+            --border-color: #000;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .cv-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--container-bg);
+            padding: 40px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5em;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+            margin-top: 0;
+        }
+
+        .contact-info {
+            text-align: center;
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+
+        .contact-info a {
+            color: #000;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .section h2 {
+            font-size: 1.2em;
+            text-transform: uppercase;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        .item {
+            margin-bottom: 15px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .item-title {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #000;
+        }
+
+        .item-date {
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .item-subtitle-box {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+        
+        .tech-stack {
+            font-weight: normal;
+        }
+        .tech-stack-bold {
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .item-header, .item-subtitle-box {
+                flex-direction: column;
+            }
+            .cv-container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-container">
+    <h1>Mateusz Szczęśniak</h1>
+    <div class="contact-info">
+        m.szczesniak@op.pl | +48510191840 | Kraków, Poland | <a href="https://github.com/mszczesniak02" target="_blank">github.com/mszczesniak02</a>
+    </div>
+
+    <div class="section">
+        <h2>Work Experience</h2>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">Microwave Laboratory at the Department of Electronics, AGH</span>
+                <span class="item-date">Jul. 2025 – Aug. 2025</span>
+            </div>
+            <div class="item-subtitle-box">
+                <span>Intern</span>
+                <span>Kraków, Poland</span>
+            </div>
+            <ul>
+                <li>Executed maintenance and repairs of 3D printing infrastructure, including soldering and custom software implementation.</li>
+                <li>Liquid Dispensing System: model development and comprehensive hardware testing.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">AGH University of Kraków</span>
+                <span class="item-date">2026 – Now</span>
+            </div>
+            <div class="item-subtitle-box">
+                <span>Master of Science in Electronics and Telecommunications</span>
+                <span>Kraków, Poland</span>
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">AGH University of Kraków</span>
+                <span class="item-date">2022 – 2026</span>
+            </div>
+            <div class="item-subtitle-box">
+                <span>Bachelor of Science in Engineering – Electronics and Telecommunications</span>
+                <span>Kraków, Poland</span>
+            </div>
+            <ul>
+                <li>B.Sc. Thesis: Computer Vision-Based Building Surface Crack Analysis System.
+                    <ul>
+                        <li>4-stage CV/ML pipeline utilizing Ensemble Learning to reduce single-estimator variance for technical inspections.</li>
+                        <li><span class="tech-stack-bold">Tech Stack:</span> Python, PyTorch, Flask, CNN, U-Net, SegFormer, YOLOv8-seg, EfficientNet-B0, ConvNeXt.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Projects</h2>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">Custom soldering iron station</span>
+            </div>
+            <ul>
+                <li>Microcontroller-based (RP2040) soldering station featuring PCB design and SPI-based peripheral integration. Implemented firmware testing infrastructure.
+                    <ul>
+                        <li><span class="tech-stack-bold">Tech Stack:</span> C++, CMake, FreeRTOS, SPI, KiCAD, FreeCAD</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">Network-Based Hangman Game</span>
+            </div>
+            <ul>
+                <li>TCP/IP client-server architecture and POSIX sockets for stateful network communication. Designed a synchronous network protocol integrated with a custom ncurses-based Text User Interface (TUI).
+                    <ul>
+                        <li><span class="tech-stack-bold">Tech Stack:</span> C, TCP/IP, POSIX, TUI (ncurses)</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Volunteer Experience</h2>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">5th Cosmology School</span>
+                <span class="item-date">Jul. 2022</span>
+            </div>
+            <div class="item-subtitle-box">
+                <span>Technical assistant</span>
+                <span>Kraków, Poland</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Certifications, Technologies, Languages & Interests</h2>
+        <ul>
+            <li><span class="tech-stack-bold">Certifications:</span> ACERT ENGLISH C1</li>
+            <li><span class="tech-stack-bold">Technologies:</span> C/C++, Python, FreeRTOS, Git, ESP32, STM32, RaspBerry Pi, Linux</li>
+            <li><span class="tech-stack-bold">Languages:</span> Polish (Native); English (C1, ACERT Certification)</li>
+            <li><span class="tech-stack-bold">Interests:</span> 3D Printing, Hardware Tinkering, Automation, Open-Source Development; Music, History, Long-distance Running.</li>
+        </ul>
+    </div>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mateusz Szczęśniak - CV</title>
+    <style>
+        :root {
+            --primary-color: #333;
+            --text-color: #444;
+            --bg-color: #fcfcfc;
+            --container-bg: #fff;
+            --border-color: #000;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .cv-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--container-bg);
+            padding: 40px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5em;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+            margin-top: 0;
+        }
+
+        .contact-info {
+            text-align: center;
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+
+        .contact-info a {
+            color: #000;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .section h2 {
+            font-size: 1.2em;
+            text-transform: uppercase;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        .item {
+            margin-bottom: 15px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .item-title {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #000;
+        }
+
+        .item-date {
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .item-subtitle-box {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+        
+        .tech-stack {
+            font-weight: normal;
+        }
+        .tech-stack-bold {
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .item-header, .item-subtitle-box {
+                flex-direction: column;
+            }
+            .cv-container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-container">
+    <h1>Mateusz Szczęśniak</h1>
+    <div class="contact-info">
+        m.szczesniak@op.pl | +48510191840 | Kraków, Poland | <a href="https://github.com/mszczesniak02" target="_blank">github.com/mszczesniak02</a>
+    </div>
+
+    <div class="section">
+        <h2>Work Experience</h2>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">Microwave Laboratory at the Department of Electronics, AGH</span>
+                <span class="item-date">Jul. 2025 – Aug. 2025</span>
+            </div>
+            <div class="item-subtitle-box">
+                <span>Intern</span>
+                <span>Kraków, Poland</span>
+            </div>
+            <ul>
+                <li>Executed maintenance and repairs of 3D printing infrastructure, including soldering and custom software implementation.</li>
+                <li>Liquid Dispensing System: model development and comprehensive hardware testing.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">AGH University of Kraków</span>
+                <span class="item-date">2026 – Now</span>
+            </div>
+            <div class="item-subtitle-box">
+                <span>Master of Science in Electronics and Telecommunications</span>
+                <span>Kraków, Poland</span>
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">AGH University of Kraków</span>
+                <span class="item-date">2022 – 2026</span>
+            </div>
+            <div class="item-subtitle-box">
+                <span>Bachelor of Science in Engineering – Electronics and Telecommunications</span>
+                <span>Kraków, Poland</span>
+            </div>
+            <ul>
+                <li>B.Sc. Thesis: Computer Vision-Based Building Surface Crack Analysis System.
+                    <ul>
+                        <li>4-stage CV/ML pipeline utilizing Ensemble Learning to reduce single-estimator variance for technical inspections.</li>
+                        <li><span class="tech-stack-bold">Tech Stack:</span> Python, PyTorch, Flask, CNN, U-Net, SegFormer, YOLOv8-seg, EfficientNet-B0, ConvNeXt.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Projects</h2>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">Custom soldering iron station</span>
+            </div>
+            <ul>
+                <li>Microcontroller-based (RP2040) soldering station featuring PCB design and SPI-based peripheral integration. Implemented firmware testing infrastructure.
+                    <ul>
+                        <li><span class="tech-stack-bold">Tech Stack:</span> C++, CMake, FreeRTOS, SPI, KiCAD, FreeCAD</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">Network-Based Hangman Game</span>
+            </div>
+            <ul>
+                <li>TCP/IP client-server architecture and POSIX sockets for stateful network communication. Designed a synchronous network protocol integrated with a custom ncurses-based Text User Interface (TUI).
+                    <ul>
+                        <li><span class="tech-stack-bold">Tech Stack:</span> C, TCP/IP, POSIX, TUI (ncurses)</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Volunteer Experience</h2>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">5th Cosmology School</span>
+                <span class="item-date">Jul. 2022</span>
+            </div>
+            <div class="item-subtitle-box">
+                <span>Technical assistant</span>
+                <span>Kraków, Poland</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Certifications, Technologies, Languages & Interests</h2>
+        <ul>
+            <li><span class="tech-stack-bold">Certifications:</span> ACERT ENGLISH C1</li>
+            <li><span class="tech-stack-bold">Technologies:</span> C/C++, Python, FreeRTOS, Git, ESP32, STM32, RaspBerry Pi, Linux</li>
+            <li><span class="tech-stack-bold">Languages:</span> Polish (Native); English (C1, ACERT Certification)</li>
+            <li><span class="tech-stack-bold">Interests:</span> 3D Printing, Hardware Tinkering, Automation, Open-Source Development; Music, History, Long-distance Running.</li>
+        </ul>
+    </div>
+</div>
+
+</body>
+</html>
